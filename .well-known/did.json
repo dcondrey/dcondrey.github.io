@@ -1,0 +1,35 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1"
+  ],
+  "id": "did:web:dcondrey.github.io",
+  "alsoKnownAs": [
+    "did:web:dcondrey.github.io:rule30",
+    "did:web:writerslogic.com",
+    "https://orcid.org/0009-0003-1849-2963",
+    "https://github.com/dcondrey",
+    "https://github.com/dcondrey/rule30",
+    "https://arxiv.org/a/condrey_d_1",
+    "https://scholar.google.com/citations?user=0OV_Wr8AAAAJ",
+    "https://writerslogic.com",
+    "https://www.researchgate.net/profile/David-Condrey",
+    "https://oeis.org/wiki/User:David_L._Condrey"
+  ],
+  "service": [
+    {
+      "id": "did:web:dcondrey.github.io#rule30",
+      "type": "LinkedDomains",
+      "serviceEndpoint": "https://dcondrey.github.io/rule30/"
+    },
+    {
+      "id": "did:web:dcondrey.github.io#github",
+      "type": "SourceRepository",
+      "serviceEndpoint": "https://github.com/dcondrey"
+    },
+    {
+      "id": "did:web:dcondrey.github.io#author",
+      "type": "LinkedDomains",
+      "serviceEndpoint": "https://writerslogic.com"
+    }
+  ]
+}
