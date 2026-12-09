@@ -1,7 +1,138 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>David L. Condrey</title><link rel="canonical" href="https://dcondrey.github.io/">
-<style>body{font:17px/1.5 Georgia,serif;max-width:36em;margin:4em auto;padding:0 1em;color:#1d2830}a{color:#0b5566}</style></head>
-<body><h1>David L. Condrey</h1>
-<p><a href="https://dcondrey.github.io/rule30/">Rule 30 Proof Atlas</a> &middot; <a href="https://github.com/dcondrey">GitHub</a> &middot; <a href="https://orcid.org/0009-0003-1849-2963">ORCID</a> &middot; <a href="https://writerslogic.com">WritersLogic</a></p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>David L. Condrey</title>
+<meta name="description" content="David L. Condrey: writer, developer and Marine Corps veteran. Research on Rule 30, authorship provenance standards, WritersLogic, public-accountability tools, writing and software.">
+<link rel="canonical" href="https://dcondrey.github.io/">
+<link rel="me" href="https://github.com/dcondrey">
+<link rel="me" href="https://bsky.app/profile/davidcondrey.bsky.social">
+<link rel="me" href="https://orcid.org/0009-0003-1849-2963">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"David L. Condrey","url":"https://dcondrey.github.io/","description":"Writer, developer, Marine Corps vet.",
+"identifier":"https://orcid.org/0009-0003-1849-2963",
+"sameAs":["https://orcid.org/0009-0003-1849-2963","https://github.com/dcondrey","https://writerslogic.com","https://arxiv.org/a/condrey_d_1","https://scholar.google.com/citations?user=0OV_Wr8AAAAJ","https://www.researchgate.net/profile/David-Condrey","https://oeis.org/wiki/User:David_L._Condrey","https://datatracker.ietf.org/person/David%20Condrey","https://stackoverflow.com/users/1922144/david-condrey","https://bsky.app/profile/davidcondrey.bsky.social"]}
+</script>
+<style>
+:root{--bg:#fbfaf7;--ink:#1b2328;--ink2:#4a5660;--line:#e2ded6;--accent:#0b5566;--card:#fff;
+  --serif:Georgia,'Iowan Old Style','Times New Roman',serif;--ui:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1418;--ink:#e6e9eb;--ink2:#9aa6ae;--line:#26313a;--accent:#5fb7c9;--card:#141b20}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--serif)}
+a{color:var(--accent);text-underline-offset:2px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header{padding:4.5rem 0 2rem;border-bottom:1px solid var(--line)}
+h1{font:700 clamp(2.2rem,5vw,3.2rem)/1.1 var(--ui);margin:0 0 .5rem;letter-spacing:-.01em}
+.lede{font-size:1.2rem;color:var(--ink2);max-width:38rem;margin:0 0 1.2rem;text-wrap:pretty}
+nav.jump{display:flex;flex-wrap:wrap;gap:.35rem .9rem;font:500 .9rem var(--ui)}
+nav.jump a{text-decoration:none}
+section{padding:2.6rem 0 1rem}
+h2{font:700 .8rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:0 0 1.1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.05rem 1.15rem 1.1rem;display:flex;flex-direction:column;gap:.35rem}
+.card h3{font:650 1.05rem/1.3 var(--ui);margin:0}
+.card h3 a{text-decoration:none;color:var(--ink)}
+.card h3 a:hover{color:var(--accent)}
+.card p{margin:0;color:var(--ink2);font-size:.95rem;text-wrap:pretty}
+.meta{font:.78rem var(--mono);color:var(--ink2);margin-top:auto;padding-top:.35rem;display:flex;flex-wrap:wrap;gap:.2rem .8rem}
+.meta a{white-space:nowrap}
+.feature{grid-column:1/-1;border-left:3px solid var(--accent)}
+ul.list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+ul.list li{border-bottom:1px solid var(--line);padding-bottom:.55rem}
+ul.list .y{font:.78rem var(--mono);color:var(--ink2);margin-right:.6rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 3rem;font:.9rem var(--ui);color:var(--ink2)}
+footer .links{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-bottom:.8rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>David L. Condrey</h1>
+  <p class="lede">Writer, developer and Marine Corps veteran. I work on verifiable authorship and provenance, open mathematical problems, and tools that make public promises checkable.</p>
+  <nav class="jump" aria-label="Sections"><a href="#research">Research</a><a href="#standards">Standards</a><a href="#writerslogic">WritersLogic</a><a href="#advocacy">Advocacy</a><a href="#writing">Writing</a><a href="#software">Software</a><a href="#elsewhere">Elsewhere</a></nav>
+</div></header>
+
+<main class="wrap">
+<section id="research">
+  <h2>Research</h2>
+  <div class="grid">
+    <article class="card feature">
+      <h3><a href="https://dcondrey.github.io/rule30/">Rule 30 Proof Atlas</a></h3>
+      <p>Proof-oriented, reproducible research on the three Wolfram Rule 30 Prize Problems: partial theorems, exact certificates, kernel-checked Lean bridges and audited experiments, indexed by what each prize still depends on.</p>
+      <div class="meta"><a href="https://github.com/dcondrey/rule30">repository</a><a href="https://doi.org/10.5281/zenodo.24989894">doi:10.5281/zenodo.24989894</a><a href="https://dcondrey.github.io/rule30/geometry.html">geometry lab</a><a href="https://arxiv.org/abs/2609.09431">arXiv:2609.09431</a></div>
+    </article>
+  </div>
+  <ul class="list" style="margin-top:1.2rem">
+    <li><span class="y">2026</span><a href="https://arxiv.org/abs/2609.09431">Finite Configurations Cannot Generate a Constant Trace in Rule 30</a></li>
+    <li><span class="y">2026</span><a href="https://arxiv.org/abs/2604.15751">PoSME: Proof of Sequential Memory Execution via Latency-Bound Pointer Chasing with Causal Hash Binding</a></li>
+    <li><span class="y">2026</span><a href="https://arxiv.org/abs/2603.00179">Privacy-Preserving Proof of Human Authorship via Zero-Knowledge Process Attestation</a></li>
+    <li><span class="y">2026</span><a href="https://arxiv.org/abs/2603.00178">A TEE-Based Architecture for Confidential and Dependable Process Attestation in Authorship Verification</a></li>
+    <li><span class="y">2026</span><a href="https://arxiv.org/abs/2603.00177">Detecting Cognitive Signatures in Typing Behavior for Non-Intrusive Authorship Verification</a></li>
+    <li><span class="y">2026</span><a href="https://arxiv.org/abs/2602.01663">Witnessd: Proof-of-process via Adversarial Collapse</a></li>
+    <li><span class="y">2026</span><a href="https://arxiv.org/abs/2601.17280">On the Insecurity of Keystroke-Based AI Authorship Detection: Timing-Forgery Attacks Against Motor-Signal Verification</a></li>
+    <li><span class="y">2026</span><a href="https://arxiv.org/abs/2610.03565">Writerslogic at PAN 2026: Process over Content for Robust Detection under Domain Shift</a></li>
+    <li><span class="y">2026</span><a href="https://arxiv.org/abs/2610.03567">Writerslogic at the CLEF 2026 SimpleText Track: Multi-Candidate LLM Simplification and Stacked Complexity Spotting</a></li>
+    <li><span class="y">2025</span><a href="https://doi.org/10.5281/zenodo.17596062">Prime Numbers as Information-Theoretic Singularities</a></li>
+  </ul>
+</section>
+
+<section id="standards">
+  <h2>Standards contributions</h2>
+  <div class="grid">
+    <article class="card"><h3><a href="https://datatracker.ietf.org/doc/draft-condrey-posme/">IETF: Proof of Sequential Memory Execution</a></h3><p>Internet-Draft for a latency-bound sequential-work primitive with causal hash binding.</p><div class="meta"><a href="https://github.com/dcondrey/posme-draft">draft source</a></div></article>
+    <article class="card"><h3><a href="https://datatracker.ietf.org/doc/draft-condrey-content-binding/">IETF: Delimited Content Binding in Text Streams</a></h3><p>A conformant mechanism for binding content to delimited spans of text, proposed through the Independent Submissions stream.</p><div class="meta"><a href="https://github.com/dcondrey/unicode-content-binding">draft source</a></div></article>
+    <article class="card"><h3><a href="https://datatracker.ietf.org/doc/draft-condrey-rats-pop-protocol/">IETF RATS: Proof-of-Process protocol</a></h3><p>Remote attestation of the process by which a work was made, with a companion <a href="https://datatracker.ietf.org/doc/draft-condrey-rats-pop-appraisal/">appraisal draft</a>.</p><div class="meta"><a href="https://datatracker.ietf.org/person/David%20Condrey">all IETF drafts</a></div></article>
+    <article class="card"><h3><a href="https://github.com/c2pa-org">C2PA</a></h3><p>Organization member contributing to the content-credentials <a href="https://github.com/c2pa-org/specifications">specifications</a> and the <a href="https://github.com/c2pa-org/softbinding-algorithm-list">soft-binding algorithm list</a>.</p><div class="meta"><a href="https://github.com/dcondrey/cawg-process-proof-assertion">CAWG process-proof assertion</a><a href="https://github.com/dcondrey/c2pa-nlp-provenance">C2PA for NLP experiments</a></div></article>
+    <article class="card"><h3><a href="https://github.com/w3c-cg/ai-content-disclosure">W3C AI Content Disclosure CG</a></h3><p>Community group on disclosing how AI took part in making content; see also the <a href="https://dcondrey.github.io/ai-disclosure-badges/">AI disclosure badges</a>.</p></article>
+    <article class="card"><h3><a href="https://trustoverip.github.io/ctwg-main-glossary/">Trust over IP</a></h3><p>Work with the ToIP main glossary, the trust-tasks protocol task force, and a prototype MCP knowledge-retrieval platform for the reporting task force.</p></article>
+  </div>
+</section>
+
+<section id="writerslogic">
+  <h2>WritersLogic</h2>
+  <div class="grid">
+    <article class="card feature"><h3><a href="https://writerslogic.com">WritersLogic</a></h3><p>Research and tools for verifiable authorship: proof-of-process attestation, provenance standards and shared-task work on AI-text detection.</p><div class="meta"><a href="https://writerslogic.com">writerslogic.com</a><a href="https://writerslogic.com/onrecord/">OnRecord Studio</a></div></article>
+  </div>
+</section>
+
+<section id="advocacy">
+  <h2>Advocacy and public accountability</h2>
+  <div class="grid">
+    <article class="card"><h3><a href="https://dcondrey.github.io/onrecord/">OnRecord</a></h3><p>Promises are cheap; proof is checkable. A map of San Diego where each public request carries a cryptographic seal anyone can verify.</p><div class="meta"><a href="https://github.com/dcondrey/onrecord">repository</a><a href="https://writerslogic.com/onrecord/">OnRecord Studio</a></div></article>
+    <article class="card"><h3><a href="https://dcondrey.github.io/buildingforgood/">Building for Good</a></h3><p>Decision support for downtown San Diego outreach planning, auditing what unsheltered residents are actually offered.</p><div class="meta"><a href="https://github.com/dcondrey/buildingforgood">repository</a></div></article>
+    <article class="card"><h3><a href="https://doi.org/10.5281/zenodo.23451586">How Help is Offered Matters</a></h3><p>San Diego homelessness accountability: how the manner of an offer of help shapes its outcome.</p><div class="meta"><span>2026 · Zenodo</span></div></article>
+    <article class="card"><h3><a href="https://doi.org/10.5281/zenodo.16978551">Homelessness as Proof of Civilization's Bankruptcy</a></h3><p>An essay on what visible homelessness says about the institutions around it.</p><div class="meta"><span>2025 · Zenodo</span></div></article>
+  </div>
+</section>
+
+<section id="writing">
+  <h2>Writing</h2>
+  <div class="grid">
+    <article class="card feature"><h3><a href="https://dcondrey.github.io/the-definition-of-love/">The Definition of Love</a></h3><p>A forthcoming novel. Join the reader list for news of its release.</p></article>
+    <article class="card"><h3><a href="https://doi.org/10.5281/zenodo.16929661">The Explanatory Wound</a></h3><p>Why consciousness cannot stop asking why.</p><div class="meta"><span>2025 · Zenodo</span></div></article>
+  </div>
+</section>
+
+<section id="software">
+  <h2>Software</h2>
+  <div class="grid">
+    <article class="card"><h3><a href="https://github.com/dcondrey/crosstalk">crosstalk</a></h3><p>Metacognitive multi-agent orchestrator: an adaptive debate swarm with sandboxed verification and tamper-evident transcripts.</p></article>
+    <article class="card"><h3><a href="https://github.com/dcondrey/blindmind">blindmind</a></h3><p>A local-first take on blind variation and selective retention for concepts rather than code.</p></article>
+    <article class="card"><h3><a href="https://pypi.org/projects/misterdev/">misterdev</a></h3><p>Autonomous build orchestrator that plans a goal into tasks and edits code with anchored replacements.</p><div class="meta"><a href="https://github.com/dcondrey/misterdev">repository</a></div></article>
+    <article class="card"><h3><a href="https://guillochestudio.com">Guilloché Studio</a></h3><p>Engraving-grade guilloché pattern generation in the browser.</p></article>
+    <article class="card"><h3><a href="https://github.com/dcondrey/unicode-safety-check">unicode-safety-check</a></h3><p>GitHub Action that flags adversarial Unicode in pull requests: invisible characters, bidi attacks and homoglyphs.</p></article>
+    <article class="card"><h3><a href="https://dcondrey.github.io/html-email/">html-email</a></h3><p>A zero-dependency, hand-authored HTML email framework that keeps support for the oldest clients.</p></article>
+    <article class="card"><h3>CLEF and PAN 2026 shared tasks</h3><p>Entries in <a href="https://github.com/dcondrey/trajectory-detection-clef2026">reasoning-trajectory detection</a> (first place in source detection), <a href="https://github.com/dcondrey/voight-kampff-clef2026">AI-generated text detection</a>, <a href="https://github.com/dcondrey/style-change-clef2026">style change</a>, <a href="https://github.com/dcondrey/simpletext-clef2026">SimpleText</a> and <a href="https://github.com/dcondrey/sense-clef2026">sensemaking</a>.</p></article>
+    <article class="card"><h3><a href="https://github.com/dcondrey/audio-provenance-wrapper-poc">Audio provenance in Ableton Live</a></h3><p>Proof of concept capturing provenance for music production through a wrapper plug-in.</p></article>
+  </div>
+</section>
+</main>
+
+<footer id="elsewhere"><div class="wrap">
+  <div class="links">
+    <a href="https://github.com/dcondrey">GitHub</a><a href="https://bsky.app/profile/davidcondrey.bsky.social">Bluesky</a><a href="https://orcid.org/0009-0003-1849-2963">ORCID</a><a href="https://arxiv.org/a/condrey_d_1">arXiv</a><a href="https://scholar.google.com/citations?user=0OV_Wr8AAAAJ">Google Scholar</a><a href="https://www.researchgate.net/profile/David-Condrey">ResearchGate</a><a href="https://oeis.org/wiki/User:David_L._Condrey">OEIS</a><a href="https://datatracker.ietf.org/person/David%20Condrey">IETF</a><a href="https://stackoverflow.com/users/1922144/david-condrey">Stack Overflow</a><a href="https://writerslogic.com">WritersLogic</a><a href="https://ko-fi.com/davidcondrey">Ko-fi</a>
+  </div>
+  <div>David L. Condrey. Identity: <a href="/.well-known/did.json">did:web:dcondrey.github.io</a>.</div>
+</div></footer>
+</body>
+</html>
